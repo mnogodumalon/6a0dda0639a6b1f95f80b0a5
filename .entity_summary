@@ -1,0 +1,8 @@
+- Kunden (kunden): vorname[string/text], nachname[string/text], telefon[string/tel], email[string/email], strasse[string/text], hausnummer[string/text], plz[string/text], ort[string/text]
+- Katzen (katzen): katzenname[string/text], rasse[string/text], geburtsdatum[date/date], geschlecht[lookup/radio], farbe[string/text], impfstatus[lookup/select], besonderheiten[string/textarea], besitzer[applookup/select]
+  → besitzer links to app_id 6a0dd9cd59bfe72b0526feba
+- Zusatzleistungen (zusatzleistungen): beschreibung[string/textarea], preis[number], leistungsname[string/text]
+- Buchungen (buchungen): kunde[applookup/select], katze[applookup/select], anreise[date/date], abreise[date/date], unterkunftstyp[lookup/select], zusatzleistungen[multipleapplookup/select], preis_pro_nacht[number], gesamtpreis[number], status[lookup/select], notizen[string/textarea]
+  → kunde links to app_id 6a0dd9cd59bfe72b0526feba
+  → katze links to app_id 6a0dd9d75a5c3e45627688e2
+  → zusatzleistungen links to app_id 6a0dd9d89cd72d7f1a159ddc

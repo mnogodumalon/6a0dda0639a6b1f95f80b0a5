@@ -1,0 +1,39 @@
+{
+  "KundenDialog.tsx": {
+    "vorname": "z. B. Maria",
+    "nachname": "z. B. Müller",
+    "email": "beispiel@example.com",
+    "telefon": "z. B. 030 123456",
+    "strasse": "z. B. Hauptstraße",
+    "hausnummer": "z. B. 42 a",
+    "plz": "z. B. 10115",
+    "ort": "z. B. Berlin"
+  },
+  "KatzenDialog.tsx": {
+    "katzenname": "z. B. Whiskers",
+    "rasse": "z. B. Britisch Kurzhaar",
+    "geburtsdatum": "Wann wurde das Kätzchen geboren?",
+    "geschlecht": "z. B. Weiblich, Männlich",
+    "farbe": "z. B. Orange Tabby",
+    "impfstatus": "Impfungen vorhanden?",
+    "besonderheiten": "Allergien, Verhaltenshinweise, Medikamente...",
+    "besitzer": "Welcher Kunde ist Besitzer?"
+  },
+  "ZusatzleistungenDialog.tsx": {
+    "leistungsname": "z. B. Spielsession",
+    "preis": "z. B. 15,50",
+    "beschreibung": "Was ist in der Leistung enthalten?"
+  },
+  "BuchungenDialog.tsx": {
+    "kunde": "Welcher Kunde bucht?",
+    "katze": "Welche Katze kommt?",
+    "anreise": "Wann kommt die Katze an?",
+    "abreise": "Wann wird die Katze abgeholt?",
+    "unterkunftstyp": "z. B. Standard, Komfort",
+    "preis_pro_nacht": "z. B. 25,00",
+    "zusatzleistungen": "Zusatzleistungen wählen",
+    "gesamtpreis": "z. B. 120,00",
+    "status": "z. B. Angefragt, Bestätigt",
+    "notizen": "Spezielle Wünsche, Verhalten, Diäthinweise..."
+  }
+}

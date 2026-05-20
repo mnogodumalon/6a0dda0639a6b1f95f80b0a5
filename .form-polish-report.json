@@ -1,0 +1,28 @@
+{
+  "entities": {
+    "Kunden": {
+      "placeholders_set": 8,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Kontaktdaten (Name, Adresse, E-Mail, Telefon). Keine Numerik, keine Datenpaare, keine applookup-Ketten mit Preisen. Berechnung nicht sinnvoll."
+    },
+    "Katzen": {
+      "placeholders_set": 8,
+      "defaults_keys": ["impfstatus"],
+      "computed_keys": [],
+      "reason": "Stammdaten zu Haustieren. Geburtsdatum ist vorhanden, aber ohne Preis-Context in diesem Entity nicht als Kostenfaktor relevant. Keine Multiplikationen, keine Aggregaten."
+    },
+    "Zusatzleistungen": {
+      "placeholders_set": 3,
+      "defaults_keys": ["preis"],
+      "computed_keys": [],
+      "reason": "Tarif-Verwaltung: Name, Beschreibung, Preis. Das preis-Feld ist reine Input (werden als Lookup-Target von Buchungen verwendet, nicht hier berechnet). Keine Mengen-Multiplikation oder Aggregaten."
+    },
+    "Buchungen": {
+      "placeholders_set": 10,
+      "defaults_keys": ["anreise", "abreise", "unterkunftstyp", "preis_pro_nacht", "status"],
+      "computed_keys": ["_buchung_dauer_nächte", "_buchung_zimmerkosten", "gesamtpreis"],
+      "reason": "Aufenthalts-Entity: Datumspaar (anreise/abreise) × Zimmerpreis + multipleapplookup Zusatzleistungen (mit target_numeric_fields.preis). MODUS-2-Funktion für gesamtpreis: Zimmerkosten = preis_pro_nacht × Tage, Zusatzkosten via ctx.sumOver auf zusatzleistungen.preis, Total = Zimmer + Zusatz. Virtuelle Dauer-Keys für Aggregat-Anzeige."
+    }
+  }
+}
