@@ -89,6 +89,30 @@ export default function DashboardOverview() {
 
   return (
     <div className="space-y-6">
+      {/* Intent Navigation */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <a href="#/intents/neue-buchung" className="bg-card border border-border border-l-4 border-l-primary rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow flex items-center gap-4 no-underline">
+          <div className="flex-1 min-w-0">
+            <div className="flex items-center gap-2 mb-0.5">
+              <IconPlus size={16} className="text-primary shrink-0" />
+              <span className="font-semibold text-sm text-foreground">Neue Buchung anlegen</span>
+            </div>
+            <p className="text-xs text-muted-foreground truncate">Kunde auswählen → Katze → Aufenthalt konfigurieren → Buchung erstellen</p>
+          </div>
+          <IconChevronRight size={16} className="text-muted-foreground shrink-0" />
+        </a>
+        <a href="#/intents/buchung-verwalten" className="bg-card border border-border border-l-4 border-l-primary rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow flex items-center gap-4 no-underline">
+          <div className="flex-1 min-w-0">
+            <div className="flex items-center gap-2 mb-0.5">
+              <IconPencil size={16} className="text-primary shrink-0" />
+              <span className="font-semibold text-sm text-foreground">Buchung verwalten</span>
+            </div>
+            <p className="text-xs text-muted-foreground truncate">Buchung auswählen → Status aktualisieren → Check-in / Check-out / Stornierung</p>
+          </div>
+          <IconChevronRight size={16} className="text-muted-foreground shrink-0" />
+        </a>
+      </div>
+
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
